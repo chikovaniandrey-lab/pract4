@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "StudentTracker",
+    "slug": "student-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.example.studenttracker"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.studenttracker"
+    }
+  }
+}
